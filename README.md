@@ -1,0 +1,4 @@
+-   npm install
+-   npx zen generate
+-   npx zen migrate deploy
+-   npm run dev
